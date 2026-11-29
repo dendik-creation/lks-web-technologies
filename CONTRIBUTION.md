@@ -4,10 +4,10 @@ Terima kasih atas minatmu menambahkan arsip ke repository ini.
 
 ## Struktur folder
 
-Arsip dikelompokkan berdasarkan **tahun**, lalu **jenjang** (`kabupaten`, `provinsi`, `nasional`, atau `wordskills`), lalu **lokasi**:
+Arsip disimpan di folder `sources/`, dikelompokkan berdasarkan **tahun**, lalu **jenjang** (`kabupaten`, `provinsi`, `nasional`, atau `wordskills`), lalu **lokasi**:
 
 ```text
-<tahun>/<jenjang>/<lokasi>/<isi source>
+sources/<tahun>/<jenjang>/<lokasi>/<isi source>
 ```
 
 - Nama folder tahun wajib 4 digit angka, misalnya `2023`.
@@ -18,19 +18,20 @@ Arsip dikelompokkan berdasarkan **tahun**, lalu **jenjang** (`kabupaten`, `provi
 Contoh struktur saat ini:
 
 ```text
-2023/
-├── kabupaten/
-│   └── kudus/
-│       └── <isi source>
-└── provinsi/
-    └── jawa-tengah/
-        └── <isi source>
+sources/
+└── 2023/
+    ├── kabupaten/
+    │   └── kudus/
+    │       └── <isi source>
+    └── provinsi/
+        └── jawa-tengah/
+            └── <isi source>
 ```
 
 ## Menambahkan arsip
 
 1. Pastikan kamu memiliki izin untuk membagikan materi yang akan ditambahkan.
-2. Buat atau pilih folder `<tahun>/<jenjang>/<lokasi>` yang sesuai.
+2. Buat atau pilih folder `sources/<tahun>/<jenjang>/<lokasi>` yang sesuai.
 3. Masukkan berkas sumber (PDF atau ZIP/RAR), masing-masing maksimal 25 MB, ke folder tersebut.
 4. Daftar arsip pada README diperbarui otomatis setiap hari, jadi tidak perlu mengeditnya manual. Jangan hapus penanda `<!-- daftar-arsip:start -->` dan `<!-- daftar-arsip:end -->`.
 5. Ajukan pull request dengan format pada bagian [Format commit dan pull request](#format-commit-dan-pull-request).
@@ -87,5 +88,5 @@ docs: perbarui daftar arsip pada README
 Pull request mengikuti aturan yang sama:
 
 - Judul pull request memakai format `<tipe>: <deskripsi singkat>`.
-- Deskripsi minimal memuat ringkasan perubahan dan daftar arsip yang ditambahkan dalam bentuk `<tahun>/<jenjang>/<lokasi>`.
+- Deskripsi minimal memuat ringkasan perubahan dan daftar arsip yang ditambahkan dalam bentuk `sources/<tahun>/<jenjang>/<lokasi>`.
 - Cantumkan pernyataan bahwa kamu memiliki izin untuk membagikan materi tersebut.

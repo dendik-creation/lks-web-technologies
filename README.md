@@ -4,7 +4,7 @@ Kumpulan soal dan bahan latihan Lomba Kompetensi Siswa (LKS) bidang Web Technolo
 
 ## Daftar arsip
 
-Arsip dikelompokkan berdasarkan **tahun** (4 digit angka), lalu **jenjang** (`kabupaten`, `provinsi`, `nasional`, atau `wordskills`) dan **lokasi**. Aturan penamaan lengkap ada di [panduan kontribusi](CONTRIBUTION.md#struktur-folder).
+Arsip disimpan di folder `sources/`, dikelompokkan berdasarkan **tahun** (4 digit angka), lalu **jenjang** (`kabupaten`, `provinsi`, `nasional`, atau `wordskills`) dan **lokasi**. Aturan penamaan lengkap ada di [panduan kontribusi](CONTRIBUTION.md#struktur-folder).
 
 <!-- daftar-arsip:start -->
 <table>
@@ -19,16 +19,16 @@ Arsip dikelompokkan berdasarkan **tahun** (4 digit angka), lalu **jenjang** (`ka
     <tr>
       <td align="center" rowspan="2">2023</td>
       <td>Kabupaten</td>
-      <td><a href="2023/kabupaten/kudus/">Kudus</a></td>
+      <td><a href="sources/2023/kabupaten/kudus/">Kudus</a></td>
     </tr>
     <tr>
       <td>Provinsi</td>
-      <td><a href="2023/provinsi/jawa-tengah/">Jawa Tengah</a></td>
+      <td><a href="sources/2023/provinsi/jawa-tengah/">Jawa Tengah</a></td>
     </tr>
     <tr>
       <td align="center">2026</td>
       <td>Kabupaten</td>
-      <td><a href="2026/kabupaten/kudus/">Kudus</a></td>
+      <td><a href="sources/2026/kabupaten/kudus/">Kudus</a></td>
     </tr>
   </tbody>
 </table>

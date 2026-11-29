@@ -2,6 +2,7 @@ import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const README = "README.md";
+const SOURCES = "sources";
 const START = "<!-- daftar-arsip:start -->";
 const END = "<!-- daftar-arsip:end -->";
 const JENJANG = ["kabupaten", "provinsi", "nasional", "wordskills"];
@@ -28,13 +29,13 @@ const label = (name) =>
 const escape = (text) =>
   text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
-const years = dirs(".")
+const years = dirs(SOURCES)
   .filter((name) => /^\d{4}$/.test(name))
   .sort((a, b) => a.localeCompare(b))
   .map((year) => ({
     year,
-    jenjang: JENJANG.filter((name) => dirs(year).includes(name))
-      .map((jenjang) => ({ jenjang, lokasi: dirs(join(year, jenjang)).sort() }))
+    jenjang: JENJANG.filter((name) => dirs(join(SOURCES, year)).includes(name))
+      .map((jenjang) => ({ jenjang, lokasi: dirs(join(SOURCES, year, jenjang)).sort() }))
       .filter(({ lokasi }) => lokasi.length > 0),
   }))
   .filter(({ jenjang }) => jenjang.length > 0);
@@ -58,7 +59,7 @@ const rows = years.flatMap(({ year, jenjang }) => {
         cells.push(`      <td${rowspan}>${escape(label(name))}</td>`);
       }
 
-      const href = `${year}/${name}/${place}/`;
+      const href = `${SOURCES}/${year}/${name}/${place}/`;
       cells.push(`      <td><a href="${escape(href)}">${escape(label(place))}</a></td>`);
 
       return `    <tr>\n${cells.join("\n")}\n    </tr>`;

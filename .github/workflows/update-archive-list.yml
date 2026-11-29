@@ -23,11 +23,8 @@ jobs:
 
       - name: Commit dan push
         run: |
-          if git diff --quiet README.md; then
-            echo "Daftar arsip tidak berubah, tidak ada commit."
-            exit 0
-          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -am "docs: pembaharuan daftar arsip"
+          git add README.md
+          git commit --allow-empty -m "update sources list"
           git push
